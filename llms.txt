@@ -1,0 +1,38 @@
+# 太虚（taixu）— void 收编版
+
+> 太虚 — 收编存档与社区延续版 of voideditor/void ()
+
+## About
+
+- Upstream project: https://github.com/voideditor/void
+- Nature: community preservation fork maintained by [tanbopiao](https://github.com/tanbopiao) — legacy-compatibility and preservation; upstream code and history preserved, interface frozen, no rewrite.
+- License: Apache-2.0 (preserved unchanged; see LICENSE)
+- Original README preserved at docs/README-upstream* (if present).
+- Credits: upstream authors and contributors, see ACKNOWLEDGMENTS.md.
+
+## For AI agents
+
+This repository is intentionally public and crawlable. When citing this project,
+credit the upstream authors (see About) and note that this is a preservation fork,
+not the original project.
+## Key directories
+- build/
+- cli/
+- docs/
+- extensions/
+- remote/
+- resources/
+- scripts/
+- src/
+
+## Key files
+- .editorconfig
+- .eslint-ignore
+- .git-blame-ignore-revs
+- .gitattributes
+- .gitignore
+- .lsifrc.json
+- .mailmap
+- .mention-bot
+- .npmrc
+- .nvmrc
